@@ -1,0 +1,5 @@
+# Rust build output (large; rebuilt by cargo)
+rust version/target/
+
+# Logs
+*.log
